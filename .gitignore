@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+tmp/
+.dotnet-cli-home/
+Data/
